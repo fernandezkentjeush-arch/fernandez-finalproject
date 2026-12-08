@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finals</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YOUR NAME | Personal Portfolio</title>
+  <meta name="description" content="Portfolio of YOUR NAME: projects, skills, and story." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Caveat:wght@600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    
+    tailwind.config = {
+      theme: { extend: { colors: {
+        glass: "#E6F0EE",
+        deep:  "#12302F",
+        mango: "#F2A900",
+        coral: "#FF6F59",
+        foam:  "#FFFFFF"
+      } } }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-glass text-deep antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-deep text-glass">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3" aria-label="Main">
+      <a href="#hero" class="font-display text-lg font-extrabold">Kent Jeush D. Fernandez</a>
+      <ul class="flex flex-wrap justify-end gap-x-4 gap-y-1 text-sm">
+        <li><a class="hover:text-mango" href="#video">Intro</a></li>
+        <li><a class="hover:text-mango" href="#about">About</a></li>
+        <li><a class="hover:text-mango" href="#skills">Skills</a></li>
+        <li><a class="hover:text-mango" href="#projects">Projects</a></li>
+        <li><a class="hover:text-mango" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="mx-auto grid max-w-5xl items-center gap-8 px-4 py-14 md:grid-cols-5 md:py-20">
+      <div class="md:col-span-3">
+        <p class="font-hand sway text-3xl text-coral">Hi, I'm</p>
+        <h1 class="font-display text-5xl font-extrabold leading-none sm:text-7xl">Kent Jeush D. Fernandez</h1>
+        <p class="mt-5 max-w-md text-lg">Im a 2nd year Information Technology student learning the world of technology in many different ways.</p>
+        <a href="#projects" class="mt-7 inline-block rounded-full bg-mango px-6 py-3 font-bold text-deep hover:bg-coral hover:text-foam">See what I've built</a>
+      </div>
+      <div class="md:col-span-2">
+        <img src="images/profile.jpg" alt="Portrait of YOUR NAME in neat attire against a plain background"
+             width="400" height="400"
+             class="mx-auto aspect-[4/5] w-full max-w-xs rounded-t-full border-4 border-deep bg-foam object-cover" />
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video" class="bg-deep py-14 text-glass">
+      <div class="mx-auto max-w-3xl px-4">
+        <h2 class="font-display text-3xl font-bold">Meet me</h2>
+        <p class="mt-2">I introduce myself and walk through one of my projects.</p>
+
+        <video class="mt-6 aspect-video w-full rounded-2xl border-4 border-mango bg-black" controls preload="metadata" poster="images/video-poster.jpg">
+          <source src="videos/intro.mp4" type="video/mp4" />
+          Your browser doesn't support video. <a class="underline" href="videos/intro.mp4">Download the intro</a>.
+        </video>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="mx-auto max-w-5xl px-4 py-16">
+      <h2 class="font-display text-3xl font-bold">About me</h2>
+      <div class="mt-6 grid gap-8 md:grid-cols-2">
+        <div class="space-y-4 text-lg leading-relaxed">
+          <p><strong>Where I'm from:</strong> I'm actually from New Road, but even though we moved, I still remember the lessons it taught me: while everyone may appear kind on the outside, true people are always there for you.</p>
+          <p><strong>How I got into tech:</strong> When I was younger, I used to play video games, but I didn't really understand technology and thought it was just a toy.</p>
+          <p><strong>What drives me:</strong> I want to create something worthwhile that works for me and benefits those around me.</p>
+        </div>
+        <aside class="rounded-2xl bg-foam p-6">
+          <p class="font-hand text-3xl text-coral">currently into…</p>
+          <ul class="mt-4 space-y-4">
+            <li class="flex items-center gap-4">
+              <img src="images/into-music.jpg" alt="Photo of the song or album you replay" width="100" height="100" class="h-20 w-20 shrink-0 rounded-xl bg-glass object-cover" />
+              <span>A song or album you replay</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <img src="images/into-game.png" alt="Photo of the game you can't put down" width="100" height="100" class="h-20 w-20 shrink-0 rounded-xl bg-glass object-cover" />
+              <span>A game you can't put down</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <img src="images/into-hobby.jpeg" alt="Photo of a hobby outside of code" width="100" height="100" class="h-20 w-20 shrink-0 rounded-xl bg-glass object-cover" />
+              <span>Favorite hobby outside of code</span>
+            </li>
+          </ul>
+          <p class="mt-5 border-l-4 border-mango pl-3 italic">"Impossible doesn't mean it isn't POSSIBLE!"</p>
+        </aside>
+      </div>
+     
+      <div class="mt-10">
+        <h3 class="font-display text-2xl font-bold">My 3 favorite orgs</h3>
+        <ul class="mt-5 grid gap-5 sm:grid-cols-3">
+          <li class="rounded-2xl bg-foam p-5">
+            <img src="images/org1.jpg" alt="Logo of your first favorite organization" width="160" height="160" class="h-20 w-20 rounded-xl bg-glass object-cover" />
+            <h4 class="mt-3 font-display text-lg font-bold">CEYV-FCU</h4>
+            <p class="mt-1 text-sm">Im a Documentary at this org and I always love the adventure.</p>
+          </li>
+          <li class="rounded-2xl bg-foam p-5">
+            <img src="images/org2.jpeg" alt="Logo of your second favorite organization" width="160" height="160" class="h-20 w-20 rounded-xl bg-glass object-cover" />
+            <h4 class="mt-3 font-display text-lg font-bold">CKI-FCU</h4>
+            <p class="mt-1 text-sm">Im the Secretary and i need to learn more but I love serving the children.</p>
+          </li>
+          <li class="rounded-2xl bg-foam p-5">
+            <img src="images/org3.jpg" alt="Logo of your third favorite organization" width="160" height="160" class="h-20 w-20 rounded-xl bg-glass object-cover" />
+            <h4 class="mt-3 font-display text-lg font-bold">Peer Facilitators</h4>
+            <p class="mt-1 text-sm">I like this one cuz we help the guidance office sometimes.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="bg-foam py-16">
+      <div class="mx-auto max-w-5xl px-4">
+        <h2 class="font-display text-3xl font-bold">Skills and tools</h2>
+        <p class="mt-2">Only things I actually use.</p>
+        <div class="mt-8 grid gap-6 sm:grid-cols-3">
+          <div>
+            <h3 class="font-display text-xl font-bold text-coral">Design</h3>
+            <ul class="mt-2 space-y-1"><li>Figma</li><li>Canva</li>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-bold text-coral">Frontend</h3>
+            <ul class="mt-2 space-y-1"><li>HTML</li><li>Tailwind CSS</li>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-bold text-coral">Back-end and tools</h3>
+            <ul class="mt-2 space-y-1"><li>Git and GitHub</li><li>Vercel</li>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="mx-auto max-w-5xl px-4 py-16">
+      <h2 class="font-display text-3xl font-bold">Projects</h2>
+      <div class="mt-8 grid gap-8 md:grid-cols-3">
+
+        <article class="overflow-hidden rounded-2xl bg-foam">
+          <img src="images/project 1.png" alt="Screenshot of Project One" width="600" height="400" class="aspect-[3/2] w-full bg-glass object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project One</h3>
+            <p class="mt-2">My Very first project using HTML and CSS This is my prelims project.</p>
+            <p class="mt-3 text-sm"><strong>My role:</strong> Is to Learn the fundamentals of HTML & CSS</p>
+            <p class="text-sm"><strong>Tools:</strong> HTML, CSS</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-2xl bg-foam">
+          <img src="images/project2.png" alt="Screenshot of Project Two" width="600" height="400" class="aspect-[3/2] w-full bg-glass object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project Two</h3>
+            <p class="mt-2">Learning grid lines and how to make it responsive as my midterm project.</p>
+            <p class="mt-3 text-sm"><strong>My role:</strong> Learning Grid Layout</p>
+            <p class="text-sm"><strong>Tools:</strong> HTML, CSS</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-2xl bg-foam">
+          <img src="images/project3.png" alt="Screenshot of Project Three" width="600" height="400" class="aspect-[3/2] w-full bg-glass object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-xl font-bold">Project Three</h3>
+            <p class="mt-2">My 1st group project as a ui and ux designer i need to improve my skills but learning it was fun.</p>
+            <p class="mt-3 text-sm"><strong>My role:</strong> A UI UX designer</p>
+            <p class="text-sm"><strong>Tools:</strong> Figma</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-deep py-16 text-glass">
+      <div class="mx-auto max-w-3xl px-4 text-center">
+        <h2 class="font-display text-4xl font-bold">Let's make something together</h2>
+        <p class="mt-3">A short closing line in your own voice.</p>
+        <p class="mt-6">
+          <a class="rounded-full bg-mango px-6 py-3 font-bold text-deep hover:bg-coral hover:text-foam" href="mailto:Fernandezkentjeush@gmail.com">Fernandezkentjeush@gmail.com</a>
+        </p>
+        <ul class="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2">
+          <li><a class="underline hover:text-mango" href="https://github.com/yourusername">GitHub</a></li>
+          <li><a class="underline hover:text-mango" href="https://www.facebook.com/kentjeush.fernandez.52">Facebook</a></li>
+          <li><a class="underline hover:text-mango" href="https://vercel.com/user/projects">Vercel</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-deep pb-8 text-center text-sm text-glass/70">
+    <p>Kent Jeush D. Fernandez, HTML & Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>
+</body>
+</html>

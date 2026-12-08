@@ -1,0 +1,19 @@
+:root {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { font-family: var(--font-body); }
+.font-display { font-family: var(--font-display); }
+.font-hand { font-family: var(--font-hand); }
+
+/* Handwritten note that gently sways */
+@keyframes sway { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(-1deg); } }
+.sway { animation: sway 4s ease-in-out infinite; transform-origin: left center; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sway { animation: none; }
+}
+:focus-visible { outline: 3px solid #F2A900; outline-offset: 3px; }
